@@ -1,2 +1,2 @@
 - CMX: Meer aandacht besteden aan de redenen waarom een CMS beter is dan de andere
-- Meer in-depth onderzoek doen naar verschillen sveltekit en next.js
+- Meer in-depth onderzoek doen naar verschillen sveltekit en next.js -> web standards
